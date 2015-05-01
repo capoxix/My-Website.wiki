@@ -70,5 +70,3 @@ If this is not your first time adding a website, then if you click on "Website T
 
 To add your new website for google translation simply click on the "Add new website" and repeat Step 1-4 
 
-##Sample Demo
--------
