@@ -26,11 +26,12 @@ Enter your page URL and the original language of your website and click next
 
 Then on the following page, which looks like the page below simply choose the settings you want and click on "Get Code".
 
+![add website's settings for google translation](https://github.com/capoxix/My-Website/blob/master/images/Add-Website-Settings.png "Add Website Settings for Google Translation")
+
 ###Step 3
 After you click "Get Code", you should be sent to a page that looks like the one below
 
-image
-
+![code snippets to add to your website](https://github.com/capoxix/My-Website/blob/master/images/Add-Website-Code.png "Code Snippets to Add to your Website)
 ###Step 4
 Simply put the code snippets where it says that you should insert it.
 
