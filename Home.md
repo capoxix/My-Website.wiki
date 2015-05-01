@@ -15,13 +15,13 @@ If you have never added a website to be translated then the link sends you to a 
 
 ###Steps to add website for translation
 ####Step 1 - Inserting URL of Website to Translate
-Click on "Add to your website now", to add website to be translated
+Click on "Add to your website now", to add website to be translated.
 
 This sends you to the following link http://translate.google.com/manager/website/add?hl=en which should look like the page below:
 
 ![add website for google translation](https://github.com/capoxix/My-Website/blob/master/images/Add-Website.png "Add Website for Google Translation")
 
-Enter your page URL and the original language of your website and click next
+Enter your page URL and the original language of your website and click next.
 
 ####Step 2 - Settings for Google Translation on Website
 
@@ -30,7 +30,7 @@ Then on the following page, which looks like the page below simply choose the se
 ![add website's settings for google translation](https://github.com/capoxix/My-Website/blob/master/images/Add-Website-Settings.png "Add Website Settings for Google Translation")
 
 ###Step 3 - Getting Code Snippets
-After you click "Get Code", you should be sent to a page that looks like the one below
+After you click "Get Code", you should be sent to a page that looks like the one below.
 
 ![code snippets to add to your website](https://github.com/capoxix/My-Website/blob/master/images/Add-Website-Code.png "Code Snippets to Add to your Website")
 
