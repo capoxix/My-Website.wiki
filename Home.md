@@ -1,4 +1,4 @@
-Using Google Translate
+Using Google Translate to Translate your Website
 =======================
 
 ##First Time Adding Website for Translation
