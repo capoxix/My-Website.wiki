@@ -1,7 +1,7 @@
 Using Google Translate to Translate your Website
 =======================
 
-##First Time Adding Website for Translation
+##Adding Website for Translation
 
 First visit this page https://translate.google.com/, the following should appear:
 
@@ -13,8 +13,8 @@ If you have never added a website to be translated then the link sends you to a 
 
 ![fist time adding website for google translation](https://github.com/capoxix/My-Website/blob/master/images/First-Time-Add-Website.png "First Time Adding Website for Google Translation")
 
-Steps to add website for translation
-###Step 1 - Inserting URL of Website to Translate
+###Steps to add website for translation
+####Step 1 - Inserting URL of Website to Translate
 Click on "Add to your website now", to add website to be translated
 
 This sends you to the following link http://translate.google.com/manager/website/add?hl=en which should look like the page below:
@@ -23,7 +23,7 @@ This sends you to the following link http://translate.google.com/manager/website
 
 Enter your page URL and the original language of your website and click next
 
-###Step 2 - Settings for Google Translation on Website
+####Step 2 - Settings for Google Translation on Website
 
 Then on the following page, which looks like the page below simply choose the settings you want and click on "Get Code".
 
@@ -34,7 +34,7 @@ After you click "Get Code", you should be sent to a page that looks like the one
 
 ![code snippets to add to your website](https://github.com/capoxix/My-Website/blob/master/images/Add-Website-Code.png "Code Snippets to Add to your Website")
 
-###Step 4 - Inserting Code Snippets into your Website
+####Step 4 - Inserting Code Snippets into your Website
 Simply put the code snippets in your html code. The meta should be placed in the head section before the closing of the head section. The snippet to display the Website Translator plugin on your page can go anywhere you'd like it to.
 
 A sample code is shown below.
