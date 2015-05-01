@@ -1,0 +1,46 @@
+Using Google Translate
+=======================
+
+##First Time Adding Website for Translation
+
+First visit this page https://translate.google.com/, the following should appear
+
+image
+
+On the page shown above, Click on "Website Translator"
+
+If you have never added a website to be translated then the link sends you to a page that looks like the one below
+
+![alt text](https://github.com/adam-p/markdown-here/raw/master/src/common/images/icon48.png "Logo Title Text 1")
+image
+
+###Step 1
+Click on "Add to your website now", to add website to be translated
+
+This sends you to the following link http://translate.google.com/manager/website/add?hl=en which should look like the page below:
+
+image
+
+###Step 2
+Enter your page URL and the original language of your website
+
+Then on the following page, which looks like the page below simply choose the settings you want and click on "Get Code".
+
+###Step 3
+After you click "Get Code", you should be sent to a page that looks like the one below
+
+image
+
+###Step 4
+Simply put the code snippets where it says that you should insert it.
+
+-------
+##Adding more website for translations
+If this is not your first time adding a website, then if you click on "Website Translator" it should send you to a page that looks like the following
+
+image
+
+To add your new website for google translation simply click on the "Add new website". Repeat Step 1-4 
+
+##Sample Demo
+-------
