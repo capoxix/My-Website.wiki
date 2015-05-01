@@ -32,9 +32,26 @@ Then on the following page, which looks like the page below simply choose the se
 After you click "Get Code", you should be sent to a page that looks like the one below
 
 ![code snippets to add to your website](https://github.com/capoxix/My-Website/blob/master/images/Add-Website-Code.png "Code Snippets to Add to your Website")
+
 ###Step 4 - Inserting Code Snippets into your Website
 Simply put the code snippets where it says that you should insert it.
+The code below shows you how.
 
+```html
+<!DOCTYPE html>
+<html>
+<head>
+	<meta name="google-translate-customization" content="6d6d6b527e5d42f4-4557ffbada888412-g9d83c0ffc6d7f6f6-2d"></meta>
+
+<title>Page Title</title>
+</head>
+<body>
+<div id="google_translate_element"></div><script type="text/javascript">
+function googleTranslateElementInit() {
+  new google.translate.TranslateElement({pageLanguage: 'en', layout: google.translate.TranslateElement.InlineLayout.SIMPLE}, 'google_translate_element');
+}
+</script><script type="text/javascript" src="//translate.google.com/translate_a/element.js?cb=googleTranslateElementInit"></script>
+```
 -------
 ##Adding more website for translations
 If this is not your first time adding a website, then if you click on "Website Translator" it should send you to a page that looks like the following
