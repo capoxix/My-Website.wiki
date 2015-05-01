@@ -70,5 +70,14 @@ If this is not your first time adding a website, then if you click on "Website T
 
 To add your new website for google translation simply click on the "Add new website" and repeat Step 1-4.
 
-###Changing the looks of the Google Translator Plugin 
+###Easy Quick Changes for modifying the style of the Google Translator Plugin 
+
+horizonal
+
+simple
+
+vertical
+
+###Website Sections that you don't want to be translated
+It is possible that you do not want your entire website to be translated. 
 
