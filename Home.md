@@ -20,8 +20,9 @@ This sends you to the following link http://translate.google.com/manager/website
 
 ![add website for google translation](https://github.com/capoxix/My-Website/blob/master/images/Add-Website.png "Add Website for Google Translation")
 
+Enter your page URL and the original language of your website and click next
+
 ###Step 2
-Enter your page URL and the original language of your website
 
 Then on the following page, which looks like the page below simply choose the settings you want and click on "Get Code".
 
