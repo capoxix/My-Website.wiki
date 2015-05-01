@@ -11,7 +11,7 @@ On the page shown above, Click on "Website Translator"
 
 If you have never added a website to be translated then the link sends you to a page that looks like the one below
 
-![alt text](https://github.com/capoxix/My-Website/tree/master/images/First-Time-Add-Website.png "Logo Title Text 1")
+![alt text](https://github.com/capoxix/My-Website/blob/master/images/First-Time-Add-Website.png "Logo Title Text 1")
 image
 
 ###Step 1
