@@ -11,14 +11,14 @@ On the page shown above, Click on "Website Translator"
 If you have never added a website to be translated then the link sends you to a page that looks like the one below
 
 ![fist time adding website for google translation](https://github.com/capoxix/My-Website/blob/master/images/First-Time-Add-Website.png "First Time Adding Website for Google Translation")
-image
+
 
 ###Step 1
 Click on "Add to your website now", to add website to be translated
 
 This sends you to the following link http://translate.google.com/manager/website/add?hl=en which should look like the page below:
 
-image
+![add website for google translation](https://github.com/capoxix/My-Website/blob/master/images/Add-Website.png "Add Website for Google Translation")
 
 ###Step 2
 Enter your page URL and the original language of your website
