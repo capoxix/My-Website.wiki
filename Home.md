@@ -39,7 +39,7 @@ Simply put the code snippets where it says that you should insert it.
 ##Adding more website for translations
 If this is not your first time adding a website, then if you click on "Website Translator" it should send you to a page that looks like the following
 
-image
+![adding more websites](https://github.com/capoxix/My-Website/blob/master/images/After-First-Time.png "Adding More Websites")
 
 To add your new website for google translation simply click on the "Add new website". Repeat Step 1-4 
 
