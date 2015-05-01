@@ -34,8 +34,9 @@ After you click "Get Code", you should be sent to a page that looks like the one
 ![code snippets to add to your website](https://github.com/capoxix/My-Website/blob/master/images/Add-Website-Code.png "Code Snippets to Add to your Website")
 
 ###Step 4 - Inserting Code Snippets into your Website
-Simply put the code snippets where it says that you should insert it.
-The code below shows you how.
+Simply put the code snippets in your html code. The meta should be placed in the head section before the closing of the head section. The snippet to display the Website Translator plugin on your page can go anywhere you'd like it to.
+
+A sample code is shown below.
 
 ```html
 <!DOCTYPE html>
@@ -51,6 +52,11 @@ function googleTranslateElementInit() {
   new google.translate.TranslateElement({pageLanguage: 'en', layout: google.translate.TranslateElement.InlineLayout.SIMPLE}, 'google_translate_element');
 }
 </script><script type="text/javascript" src="//translate.google.com/translate_a/element.js?cb=googleTranslateElementInit"></script>
+
+<h1>Google Translator Demo</h1>
+<p>This a page used to demo the google translator plugin!</p>
+</body>
+</html>
 ```
 -------
 ##Adding more website for translations
