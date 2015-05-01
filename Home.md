@@ -3,16 +3,17 @@ Using Google Translate
 
 ##First Time Adding Website for Translation
 
-First visit this page https://translate.google.com/, the following should appear
+First visit this page https://translate.google.com/, the following should appear:
 
 ![google translate page](https://github.com/capoxix/My-Website/blob/master/images/Google-Translate.png "Google Translate Page")
-On the page shown above, Click on "Website Translator"
 
-If you have never added a website to be translated then the link sends you to a page that looks like the one below
+On the page shown above, Click on "Website Translator".
+
+If you have never added a website to be translated then the link sends you to a page that looks like the one below.
 
 ![fist time adding website for google translation](https://github.com/capoxix/My-Website/blob/master/images/First-Time-Add-Website.png "First Time Adding Website for Google Translation")
 
-
+Steps to add website for translation
 ###Step 1 - Inserting URL of Website to Translate
 Click on "Add to your website now", to add website to be translated
 
