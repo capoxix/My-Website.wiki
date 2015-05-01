@@ -31,7 +31,7 @@ Then on the following page, which looks like the page below simply choose the se
 ###Step 3 - Getting Code Snippets
 After you click "Get Code", you should be sent to a page that looks like the one below
 
-![code snippets to add to your website](https://github.com/capoxix/My-Website/blob/master/images/Add-Website-Code.png "Code Snippets to Add to your Website)
+![code snippets to add to your website](https://github.com/capoxix/My-Website/blob/master/images/Add-Website-Code.png "Code Snippets to Add to your Website")
 ###Step 4 - Inserting Code Snippets into your Website
 Simply put the code snippets where it says that you should insert it.
 
