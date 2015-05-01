@@ -68,5 +68,7 @@ If this is not your first time adding a website, then if you click on "Website T
 
 ![adding more websites](https://github.com/capoxix/My-Website/blob/master/images/After-First-Time.png "Adding More Websites")
 
-To add your new website for google translation simply click on the "Add new website" and repeat Step 1-4 
+To add your new website for google translation simply click on the "Add new website" and repeat Step 1-4.
+
+###Changing the looks of the Google Translator Plugin 
 
