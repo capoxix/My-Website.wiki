@@ -5,13 +5,12 @@ Using Google Translate
 
 First visit this page https://translate.google.com/, the following should appear
 
-image
-
+![google translate page](https://github.com/capoxix/My-Website/blob/master/images/Google-Translate.png "Google Translate Page")
 On the page shown above, Click on "Website Translator"
 
 If you have never added a website to be translated then the link sends you to a page that looks like the one below
 
-![alt text](https://github.com/capoxix/My-Website/blob/master/images/First-Time-Add-Website.png "Logo Title Text 1")
+![fist time adding website for google translation](https://github.com/capoxix/My-Website/blob/master/images/First-Time-Add-Website.png "First Time Adding Website for Google Translation")
 image
 
 ###Step 1
