@@ -59,6 +59,9 @@ function googleTranslateElementInit() {
 </body>
 </html>
 ```
+The code above would look like the following:
+
+![simple demo](https://github.com/capoxix/My-Website/blob/master/images/Simeple-Demo.png "Simple Demo")
 -------
 ##Adding more website for translations
 If this is not your first time adding a website, then if you click on "Website Translator" it should send you to a page that looks like the following
