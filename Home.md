@@ -91,11 +91,40 @@ After adding the code shown above, we translate the page to Chinese[traditional]
 
 ###Easy Quick Changes to Modify the Style of the Google Translator Plugin 
 -----
-horizontal
+If you chose the inline style for the Google Translator Plugin, you would receive the code below.
+```html
+<div id="google_translate_element"></div><script type="text/javascript">
+function googleTranslateElementInit() {
+  new google.translate.TranslateElement({pageLanguage: 'en', layout: google.translate.TranslateElement.InlineLayout.HORIZONTAL}, 'google_translate_element');
+}
+</script><script type="text/javascript" src="//translate.google.com/translate_a/element.js?cb=googleTranslateElementInit"></script>
+```
+Usually, to change the looks of this you might have to go to settings to get new code. However, there is a quicker way to do this. You can simply modify the section inside the googleTranslateElementInit() function that says  "InlineLayout.____" to the inside style you want.
 
-simple
-
-vertical
+To get the horizontal style simply change that statement to be "InlineLayout.HORIZONTAL", the code would look like the one below.
+```html
+<div id="google_translate_element"></div><script type="text/javascript">
+function googleTranslateElementInit() {
+  new google.translate.TranslateElement({pageLanguage: 'en', layout: google.translate.TranslateElement.InlineLayout.HORIZONTAL}, 'google_translate_element');
+}
+</script><script type="text/javascript" src="//translate.google.com/translate_a/element.js?cb=googleTranslateElementInit"></script>
+```
+To get the dropbox style simply change that statement to be "InlineLayout.SIMPLE", the code would look like the one below.
+```html
+<div id="google_translate_element"></div><script type="text/javascript">
+function googleTranslateElementInit() {
+  new google.translate.TranslateElement({pageLanguage: 'en', layout: google.translate.TranslateElement.InlineLayout.SIMPLE}, 'google_translate_element');
+}
+</script><script type="text/javascript" src="//translate.google.com/translate_a/element.js?cb=googleTranslateElementInit"></script>
+```
+To get the vertical style simply change that statement to be "InlineLayout.VERTICAL", the code would look like the one below.
+```html
+<div id="google_translate_element"></div><script type="text/javascript">
+function googleTranslateElementInit() {
+  new google.translate.TranslateElement({pageLanguage: 'en', layout: google.translate.TranslateElement.InlineLayout.VERTICAL}, 'google_translate_element');
+}
+</script><script type="text/javascript" src="//translate.google.com/translate_a/element.js?cb=googleTranslateElementInit"></script>
+```
 
 
 
