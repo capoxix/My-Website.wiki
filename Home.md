@@ -87,9 +87,9 @@ After adding the code shown above, we translate the page to Chinese[traditional]
 ![simple no translate demo](https://github.com/capoxix/My-Website/blob/master/images/Simple-Notranslate-Demo.png "Simple No Translate Demo")
 
 
-###Easy Quick Changes for modifying the style of the Google Translator Plugin 
+###Easy Quick Changes to Modify the Style of the Google Translator Plugin 
 -----
-horizonal
+horizontal
 
 simple
 
