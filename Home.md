@@ -30,6 +30,8 @@ Then on the following page, which looks like the page below simply choose the se
 
 ![add website's settings for google translation](https://github.com/capoxix/My-Website/blob/master/images/Add-Website-Settings.png "Add Website Settings for Google Translation")
 
+The settings can be changed at a later time if necessary. Simply go to http://translate.google.com/manager/website/settings to modify the settings. Remember to replace the code with the new code given.
+
 ###Step 3 - Getting Code Snippets
 After you click "Get Code", you should be sent to a page that looks like the one below.
 
