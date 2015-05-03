@@ -79,7 +79,7 @@ It is possible that you do not want your entire website to be translated. For th
 <p> Esta es la parte que no quiero que google traduzca </p>
  </div>
 ```
-This is what we get from it.
+After adding the code shown above, we translate the page to Chinese[traditional]. The picture below shows you the section that we do not want Google Translate to translate.
 
 ![simple no translate demo](https://github.com/capoxix/My-Website/blob/master/images/Simple-Notranslate-Demo.png "Simple No Translate Demo")
 
