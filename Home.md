@@ -70,6 +70,15 @@ If this is not your first time adding a website, then if you click on "Website T
 
 To add your new website for google translation simply click on the "Add new website" and repeat Step 1-4.
 
+###Website Sections that you don't want to be translated
+It is possible that you do not want your entire website to be translated. For the particular section you don't want Google Translate to translate, just add class=notranslate to the HTML element.
+
+```html
+<div class="notranslate" style="background-color: yellow; color: blue; width: 350px";>
+<p> Section that I don't want google to translate </p>
+<p> Esta es la parte que no quiero que google traduzca </p>
+ </div>
+```
 ###Easy Quick Changes for modifying the style of the Google Translator Plugin 
 
 horizonal
@@ -78,8 +87,7 @@ simple
 
 vertical
 
-###Website Sections that you don't want to be translated
-It is possible that you do not want your entire website to be translated. For the particular section you don't want Google Translate to translate, just add class=notranslate to the HTML element.
+
 
 
 
