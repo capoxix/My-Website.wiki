@@ -13,7 +13,7 @@ If you have never added a website to be translated then the link sends you to a 
 
 ![fist time adding website for google translation](https://github.com/capoxix/My-Website/blob/master/images/First-Time-Add-Website.png "First Time Adding Website for Google Translation")
 
-###Steps to add website for translation
+###Steps to Add Website for Translation
 -----
 ####Step 1 - Inserting URL of Website to Translate
 Click on "Add to your website now", to add website to be translated.
@@ -64,7 +64,7 @@ The code above would look like the following:
 
 ![simple demo](https://github.com/capoxix/My-Website/blob/master/images/Simple-Demo.png "Simple Demo")
 
-##Adding more website for translations
+##Adding More Websites for Translations
 -----
 If this is not your first time adding a website, then if you click on "Website Translator", it should send you to a page that looks like the following
 
@@ -72,7 +72,7 @@ If this is not your first time adding a website, then if you click on "Website T
 
 To add your new website for google translation simply click on the "Add new website" and repeat Step 1-4.
 
-###Website Sections that you don't want to be translated
+###Website Sections to not Translate
 -----
 It is possible that you do not want your entire website to be translated. For the particular section you don't want Google Translate to translate, just add class=notranslate to the HTML element. To demonstrate this, I have added the code below to the code show in step 4.
 
