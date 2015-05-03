@@ -79,5 +79,7 @@ simple
 vertical
 
 ###Website Sections that you don't want to be translated
-It is possible that you do not want your entire website to be translated. 
+It is possible that you do not want your entire website to be translated. For the particular section you don't want Google Translate to translate, just add class=notranslate to the HTML element.
+
+
 
