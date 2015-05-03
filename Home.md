@@ -101,6 +101,11 @@ function googleTranslateElementInit() {
 ```
 Usually, to change the looks of this you might have to go to settings to get new code. However, there is a quicker way to do this. You can simply modify the section inside the googleTranslateElementInit() function that says  "InlineLayout.____" to the inline style you want.
 
+The following table shows the inline styles:
+| Horizontal      | Vertical           | Dropdown  |
+| ------------- |:-------------:| -----:|
+| ![Inline Horizontal](https://github.com/capoxix/My-Website/blob/master/images/Inline-Horizontal.png "Inline Horizontal")     |  ![Inline Vertical](https://github.com/capoxix/My-Website/blob/master/images/Inline-Vertical.png "Inline Vertical")   |  ![Inline Dropdown](https://github.com/capoxix/My-Website/blob/master/images/Inline-Dropdown.png "Inline Dropdown") |
+
 To get the horizontal style simply change that statement to be "InlineLayout.HORIZONTAL", the code would look like the one below.
 ```html
 <div id="google_translate_element"></div><script type="text/javascript">
