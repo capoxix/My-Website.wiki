@@ -132,7 +132,10 @@ function googleTranslateElementInit() {
 }
 </script><script type="text/javascript" src="//translate.google.com/translate_a/element.js?cb=googleTranslateElementInit"></script>
 ```
-
+##References
+https://translate.google.com/manager/website/
+https://support.google.com/translate/answer/2641276?hl=en
+https://support.google.com/translate/answer/2534601?hl=en&ref_topic=2534534
 
 
 
