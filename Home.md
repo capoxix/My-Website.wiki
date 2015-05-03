@@ -99,7 +99,7 @@ function googleTranslateElementInit() {
 }
 </script><script type="text/javascript" src="//translate.google.com/translate_a/element.js?cb=googleTranslateElementInit"></script>
 ```
-Usually, to change the looks of this you might have to go to settings to get new code. However, there is a quicker way to do this. You can simply modify the section inside the googleTranslateElementInit() function that says  "InlineLayout.____" to the inside style you want.
+Usually, to change the looks of this you might have to go to settings to get new code. However, there is a quicker way to do this. You can simply modify the section inside the googleTranslateElementInit() function that says  "InlineLayout.____" to the inline style you want.
 
 To get the horizontal style simply change that statement to be "InlineLayout.HORIZONTAL", the code would look like the one below.
 ```html
